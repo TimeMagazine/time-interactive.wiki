@@ -14,3 +14,5 @@ Code [[best-practices|Standards]] (or must-practices, if you report to Chris Wil
 
 + Chris Wilson ([@wilson428](https://github.com/wilson428/))
 + Lothar Krause ([@lothisoft](https://github.com/lothisoft/))
++ Dave Johnson ([@davejohn](https://github.com/davejohn/))
++ Pratheek Rebala ([@pratheekrebala](https://github.com/pratheekrebala/))
