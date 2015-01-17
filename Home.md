@@ -12,5 +12,5 @@ Code [[best-practices|Standards]] (or must-practices, if you report to Chris Wil
 
 ## People
 
-Chris Wilson ([@wilson428](https://github.com/wilson428/))
-Lothar Krause ([@lothisoft](https://github.com/lothisoft/))
++ Chris Wilson ([@wilson428](https://github.com/wilson428/))
++ Lothar Krause ([@lothisoft](https://github.com/lothisoft/))
