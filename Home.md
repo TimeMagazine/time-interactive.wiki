@@ -10,9 +10,14 @@ To that end, our interactives at Time are developed independently from the CMS a
 
 Code [[best-practices|Standards]] (or must-practices, if you report to Chris Wilson).
 
+## D3 Tips
+
+[[Some useful links|D3 Tips]]
+
 ## People
 
 + Chris Wilson ([@wilson428](https://github.com/wilson428/))
 + Lothar Krause ([@lothisoft](https://github.com/lothisoft/))
++ Alex Ho ([@alexandermanho](https://github.com/alexandermanho/))
 + Dave Johnson ([@davejohn](https://github.com/davejohn/))
 + Pratheek Rebala ([@pratheekrebala](https://github.com/pratheekrebala/))
