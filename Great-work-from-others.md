@@ -1,0 +1,1 @@
++ Bloomberg's [hottest year on record](http://www.bloomberg.com/graphics/2014-hottest-year-on-record/) visualization. Fantastic use of many lines on one chart and managing the eye's attention.
