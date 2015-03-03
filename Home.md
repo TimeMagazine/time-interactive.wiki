@@ -6,9 +6,22 @@ Newsroom apps need to be decoupled from the content management system and the cu
 
 To that end, our interactives at Time are developed independently from the CMS and bundled into self-assembling Javascript files using [browserify](https://www.npmjs.org/package/browserify). They are both discrete--requiring no dependencies--and discreet--interfering as little as possible with the rest of the page. 
 
+## The Cardinal Rule: EULER
+
+**E**asily
+**U**nderstood by the
+**L**east
+**E**ngaged
+**R**eader
+
 ## Standards
 
 Code [[best-practices|Standards]] (or must-practices, if you report to Chris Wilson).
+
+###The Wilson Rule:
+>When an interactive data visualization is paired with written analysis, the user should be able to recreate all of the author's assertions in the interactive itself. The author should not have access to tools or information that the user does not.
+
+See more [[discussion|The Wilson Rule]] of Wilson Rule.
 
 ## D3 Tips
 
