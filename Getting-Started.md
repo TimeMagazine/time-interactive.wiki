@@ -9,6 +9,7 @@ We'll assume you have [installed Node](http://nodejs.org/). You can then install
 The `time-interactive` command runs a script called [`generate`](bin/generate.js) that creates a new skeleton project. It takes two command-line arguments: The unique id of the interactive and the directory to which it should install.
 
 `time-interactive my_test_app ./apps`
+`cd my_test_app && npm install`
 
 By default, if the second argument is missing, the script creates a new folder in the current directory.
 
