@@ -1,10 +1,10 @@
 Welcome to the wiki page for the Time.com interactive team. Here's a good order of pages to read:
 
-[[Getting Started]]
-[[How it Works]]
-[[Safety First]]
-[[Adding Parameters]]
-[[Deployment]]
++ [[Getting Started]]
++ [[How it Works]]
++ [[Safety First]]
++ [[Adding Parameters]]
++ [[Deployment]]
 
 ## Philosophy
 
