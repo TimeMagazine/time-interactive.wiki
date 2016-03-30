@@ -5,6 +5,7 @@ Welcome to the wiki page for the Time.com interactive team. Here's a good order 
 + [[Safety First]]
 + [[Adding Parameters]]
 + [[Deployment]]
++ [[Convenience Methods]]
 
 ## Philosophy
 
