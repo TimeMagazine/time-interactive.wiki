@@ -30,7 +30,5 @@ See more [[discussion|The Wilson Rule]] of Wilson Rule.
 ## People
 
 + Chris Wilson ([@wilson428](https://github.com/wilson428/))
-+ Lothar Krause ([@lothisoft](https://github.com/lothisoft/))
-+ Alex Ho ([@alexandermanho](https://github.com/alexandermanho/))
 + Dave Johnson ([@davejohn](https://github.com/davejohn/))
 + Pratheek Rebala ([@pratheekrebala](https://github.com/pratheekrebala/))
