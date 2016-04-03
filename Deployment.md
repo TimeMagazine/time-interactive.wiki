@@ -37,7 +37,7 @@ No matter how confident you are, do not run this command without `--dryrun` the 
 
 	(dryrun) upload: src/styles.less to s3://time-static-shared/interactives/name_of_interactive/src/styles.less
 
-If everything looks good, run that same command without `--dryrun` and you'll have deployed your app. 
+If everything looks good, run that same command without `--dryrun` and you'll have deployed your app. It will the be publicly available at http://time-static-shared.s3-website-us-east-1.amazonaws.com/interactives/your_app_id
 
 If you only need to upload one file, it's easier to use the `aws s3 cp` [command](http://docs.aws.amazon.com/cli/latest/reference/s3/cp.html), which works almost identically.
 
