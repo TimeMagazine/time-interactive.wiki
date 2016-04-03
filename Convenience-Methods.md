@@ -13,10 +13,12 @@ To add the browserify command to a toolbar, go to IntelliJ - Preferences - Menus
 
 The package.json has several shortcuts for building and deploying:
 
-`npm run build` will compile `debug.js` (with the `--debug` flag)
-`npm run uglify` will compile the minified `script-min.js`
-`npm run upload` will push to AWS. Make sure you're in the root directory of the project.
-`npm run deploy` will do all three
++ `npm run build` will compile `debug.js` (with the `--debug` flag)
++ `npm run uglify` will compile the minified `script-min.js`
++ `npm run dryrun` will mock deploy your project. **Always** run this first. Make sure you're in the root directory of the project.
++ `npm run upload` will push to AWS. Make sure you're in the root directory of the project.
++ `npm run stage` will push to the AWS staging directory. Make sure you're in the root directory of the project.
++ `npm run deploy` will do all three
 
 ## Localhosts
 
