@@ -23,7 +23,7 @@ When the code you've written in `debug.js` is ready for deployment, pipe it thro
 The beauty of the bundled scripts is that they can live anywhere when combined with the `index.html` file, which mimics the markup created by the short code.
 
 ## Uploading your files
-Of course, you need to get your files onto the server for this to work. First, you need to get AWS permissions configured, which requires being in the office or on VPN. You can install the AWS command-line tool [a variety of ways](http://docs.aws.amazon.com/cli/latest/userguide/installing.html), but the easiest is probably this one, assuming you have pip.
+Of course, you need to get your files onto the server for this to work. First, you need to get AWS permissions configured, **which requires being in the office or on VPN**. You can install the AWS command-line tool [a variety of ways](http://docs.aws.amazon.com/cli/latest/userguide/installing.html), but the easiest is probably this one, assuming you have pip.
 
 	sudo pip install awscli
 
@@ -40,3 +40,5 @@ No matter how confident you are, do not run this command without `--dryrun` the 
 If everything looks good, run that same command without `--dryrun` and you'll have deployed your app. 
 
 If you only need to upload one file, it's easier to use the `aws s3 cp` [command](http://docs.aws.amazon.com/cli/latest/reference/s3/cp.html), which works almost identically.
+
+Now that you understand how to do it the hard way, go to [[Convenience Methods]] for some shortcuts for these commands.
