@@ -1,7 +1,7 @@
 ## Installation
 We'll assume you have [installed Node](http://nodejs.org/). You can then install the Time Interactive repo like so:
 
-`npm install -g time-interactive browserify uglifyjs`
+`npm install -g time-interactive`
 
 (Note: You shouldn't have to use `sudo` to use the `-g` (global) flag. If you do, see this [article](http://timonweb.com/posts/install-npm-packages-without-sudo/)).
 
@@ -21,3 +21,4 @@ This script creates a handful of files:
 + `src/styles.less` is the stylesheet for this interactive, using the [LESS](http://lesscss.org/) dynamic style sheet language.
 + `src/base.html` is the app-specific HTML for this interactive. By default, it's only a headline and introduction.
 + `screenshot.png` is the image that is loaded by default and then overwritten when the interactive loads. The default is an 800x1 white image.
++ `webpack` is a directory of Webpack configuration files you probably don't need to mess with.
