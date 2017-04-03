@@ -25,7 +25,7 @@ To that end, our interactives at Time are developed independently from the CMS a
 
 Code [[best-practices|Standards]] (or must-practices, if you report to Chris Wilson).
 
-###The Wilson Rule:
+## The Wilson Rule:
 >When an interactive data visualization is paired with written analysis, the user should be able to recreate all of the author's assertions in the interactive itself. The author should not have access to tools or information that the user does not.
 
 See more [[discussion|The Wilson Rule]] of Wilson Rule.
