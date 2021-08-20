@@ -2,7 +2,7 @@ We are *extremely* lucky to be able to deploy interactives directly on our pages
 
 ## Scope
 
-As described in [[Getting-Started]], your styles are all encased in the `id` if your interactive and the `.time-interactive` class. Make sure you keep all of your styling inside the default parent selectors in `styles.scss` unless you have a very good reason to be modifying a style outside of bounds:
+As described in [[Getting Started]], your styles are all encased in the `id` if your interactive and the `.time-interactive` class. Make sure you keep all of your styling inside the default parent selectors in `styles.scss` unless you have a very good reason to be modifying a style outside of bounds:
 
 	/* nothing outside of bounds */
 	#my_great_app_2021.time-interactive {
