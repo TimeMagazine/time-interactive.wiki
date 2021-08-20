@@ -21,8 +21,7 @@ To that end, our interactives at Time are developed independently from the CMS a
 
 Many editorial interactive projects fail on the power of their complexity. At TIME, we believe that the _first_ thing the reader sees has an obvious purpose and message, even if it allows for extensive further engagement. This is known as the "EULER Principle":
 
-**E**asily
-
+**E**asily\n
 **U**nderstood by the
 
 **L**east
