@@ -25,14 +25,3 @@ There are also a few extremely simple function that I use often enough to bake t
 + `shuffle`: Randomly reorder an array
 + `getRandom`: Get a random element from an array (without removing it)
 + `guid`: Generate a random `uuidv4` unique identifier. Used mainly when we are (always very transparently) allowing users to optionally submit anonymous data to a DynamoDB database.
-
-## Building and deploying
-
-The package.json has several shortcuts for building and deploying:
-
-+ `npm run build` will compile `debug.js` with source mapping to `script.js`, viewable in `index.html`
-+ `npm run minify` will compile the minified `script-min.js` for `embed.html`
-+ `npm run dryrun` will mock deploy your project. **Always** run this first.
-+ `npm run stage` will push to the AWS staging directory.
-+ `npm run upload` will push to AWS.
-+ `npm run deploy` will minify and upload
