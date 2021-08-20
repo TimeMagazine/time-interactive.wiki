@@ -47,6 +47,13 @@ As you'll see, the generated `debug.js` has some nice features:
 		*/
 	}
 
-From here on out, this little world inside a single `<div>` is your oyster.
+From here on out, this little world inside a single `<div>` is your oyster. You can bring in a lot of different types of files. Here's an incomplete list from [https://www.npmjs.com/package/bundle-module](bundle-module), which Chris Wilson maintains:
+
++ *Text*: using [raw-loader](https://github.com/webpack-contrib/raw-loader)
++ *.css*: using [css-loader](https://webpack.js.org/loaders/css-loader). This currently _does_ resolve paths in `url()` calls. It allows uses the [autoprefixer](https://github.com/postcss/autoprefixer#webpack) plugin to ensure browser compatibility.
++ *.less* and *.scss*: You can import `.less` and `.scss` files as well using [less-loader](https://webpack.js.org/loaders/less-loader) and [sass-loader](https://webpack.js.org/loaders/sass-loader). These are also autoprefixed.
++ *.html* and *.ejs*: The [ejs-loader](https://github.com/difelice/ejs-loader) handles both `.ejs` templates and raw `.html`.
++ *.csv*, *.tsv*, *.dsv*: The [dsv-loader](https://github.com/wbkd/dsv-loader) can handle any delimited file.
++ *.png*, *.jpg*, *.jpg*, *.gif*: The [file-loader](https://webpack.js.org/loaders/file-loader) plug can import images.
 
 Next: [[Parameters and Convenience Methods]]
