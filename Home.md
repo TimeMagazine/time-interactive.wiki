@@ -29,12 +29,6 @@ Many editorial interactive projects fail on the power of their complexity. At TI
 
 This is an aspirational rule that has been violated many times by its author, Chris Wilson.
 
-See more [[discussion|The Wilson Rule]] of Wilson Rule.
-
-## D3 Tips
-
-[[Some useful links|D3 Tips]]
-
 ## People
 
 + Chris Wilson ([@wilson428](https://github.com/wilson428/))
