@@ -45,6 +45,6 @@ As you'll see, the generated `debug.js` has some nice features:
 		anytime you want to select an element, use `el.select` or `el.selectAll` so that
 		you don't accidentally select something outside of the interactive
 		*/
-}
+	}
 
 From here on out, this little world inside a single `<div>` is your oyster.
