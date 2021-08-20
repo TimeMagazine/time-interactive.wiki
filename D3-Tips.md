@@ -1,1 +1,0 @@
-[Rotating visualization of different interpolation types](http://plnkr.co/edit/oFDYRrUhhEqFb2YZpafJ?p=preview).
