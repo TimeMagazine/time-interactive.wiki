@@ -3,9 +3,8 @@ Welcome to the wiki page for TIME's editorial engineering framework. Here's a go
 + [[Getting Started]]
 + [[Development]]
 + [[Parameters and Convenience-Methods]]
-+ [[Deployment]]
-+ [[Safety First]]
-
++ [[Previewing and Deploying]]
++ [[Safety First]]!
 
 ## TL;DR
 
