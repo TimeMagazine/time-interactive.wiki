@@ -13,9 +13,9 @@ This repository provides both a [command-line script](https://github.com/TimeMag
 
 ## Philosophy
 
-Newsroom apps need to be decoupled from the content management system and the current page environment so that they stand the greatest chance of surviving future changes and CMS migrations. At the same time, they need to be good DOM citizens when running in an article page without an iframe's prophylactic embrace. Bundling apps with Webpack allows us to enclose everything the app needs to survive in one file that can run either inside a Time.com page or on its own via the bare-bones `embed.html` that accompanies each new app generated with this module.
+Newsroom apps need to be decoupled from the content management system and the current page environment so that they stand the greatest chance of surviving future changes and CMS migrations. At the same time, they need to be good DOM citizens when running in an article page without an `<iframe>`'s prophylactic embrace. Bundling apps allows us to enclose everything the app needs to survive in one file that can run either inside a Time.com page or on its own via the bare-bones `embed.html` that accompanies each new app generated with this module.
 
-To that end, our interactives at Time are developed independently from the CMS and bundled into self-assembling Javascript files using [webpack](https://webpack.github.io/). They are both discr_ete_--requiring no dependencies--and discr_eet_--interfering as little as possible with the rest of the page (usually not at all).
+To that end, our interactives at Time are developed independently from the CMS and bundled into self-assembling Javascript files using [Webpack](https://webpack.github.io/). They are both discr_ete_&mdash;requiring no dependencies&mdash;and discr_eet_&mdash;interfering as little as possible with the rest of the page (usually not at all).
 
 ## The Cardinal Rule: EULER
 
