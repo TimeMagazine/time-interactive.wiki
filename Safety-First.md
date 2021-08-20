@@ -1,11 +1,17 @@
-## Best practices
+We are *extremely* lucky to be able to deploy interactives directly on our pages instead of `<iframes>`, making responsiveness to devices monumentally easier. But this is contingent on never interfering with the safety and performance of Time.com. Here are a few things to remember:
 
-Since these apps are designed to run smoothly on a page in which many other Javascript libraries are firing, it's important to minimize the possibility of namespace collisions and other unwanted consequences.
+## Scope
 
-### Scope
-You will notice that, default, the code in `debug.js` runs inside a closure that passes `jQuery` to a variable named `$`, which is necessary since the jQuery script that on Time.com runs in `.noConflict()` mode. (Browserify further wraps modules in closures for extra effect.)
+As described in [[Getting-Started]], your styles are all encased in the `id` if your interactive and the `.time-interactive` class. Make sure you keep all of your styling inside the default parent selectors in `styles.scss` unless you have a very good reason to be modifying a style outside of bounds:
 
-Beyond jQuery, our apps have no dependencies on external scripts. If you want to use a third-party library, you have to `require()` it in `debug.js`, thus bundling it into the final `script.js`. While this can push up the file size of the final app, it's a reasonable tradeoff for an entire project that loads and assembles with a single HTTP request.
+	/* nothing outside of bounds */
+	#my_great_app_2021.time-interactive {
+		/* All of your styles here will apply only to elements within the parent <div> of the interactive */
+		/* For example, the following, while questionably wise, would not alter the text of an article */
+		p {
+			font-size: 120px;
+		}
+	}
 
 ### Selectors
 
