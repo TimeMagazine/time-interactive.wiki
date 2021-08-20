@@ -6,8 +6,8 @@ As described in [[Getting-Started]], your styles are all encased in the `id` if 
 
 	/* nothing outside of bounds */
 	#my_great_app_2021.time-interactive {
-		/* All of your styles here will apply only to elements within the parent <div> of the interactive */
-		/* For example, the following, while questionably wise, would not alter the text of an article */
+		/* Everything here applies only to DOM elements within the interactive <div> */
+		/* E.g., the following, while questionably wise, would not alter the text of an article */
 		p {
 			font-size: 120px;
 		}
