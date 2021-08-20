@@ -25,4 +25,27 @@ For anything you install, either for pre-production calculations or inclusion in
 	npm install node-nlp --save-dev # Maybe you need to run a little natural-language processing on some text ahead of time
 	npm install fast-levenshtein --save-prod # And you need a fast implementation of Levenshtein distance in the interactive for when users enter text.
 
+As you'll see, the generated `debug.js` has some nice features:
+
+	/* importing basic dependencies and style sheets */
+	const time = require('time-interactive');
+	import { select, selectAll, event } from 'd3';
+	require("./src/time-interactive.scss");	// default styles for all interactives. Change if necessary.
+	require("./src/styles.scss");
+
+	/* this fires when the page is ready */
+	time("my_awesome_app_2020", function(interactive) {
+
+	/* base.html is automatically added to the <div> */
+	interactive.el.innerHTML = require("./src/base.html")();
+
+	let el = select(interactive.el);
+	/*
+	this is an extremely useful d3 selection of the parent div.
+	anytime you want to select an element, use `el.select` or `el.selectAll` so that
+	you don't accidentally select something outside of the interactive
+	*/
+
+}
+
 From here on out, this little world inside a single `<div>` is your oyster.
