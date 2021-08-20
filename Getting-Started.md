@@ -32,4 +32,4 @@ This shortcode generates just a small amount of markup:
 
 That's all! Everything you develop will self-assemble and build itself inside this div, removing the screenshot in the process. By default, this screenshot is included as a 1px-tall white line, but it's a good idea to eventually include a high-quality screenshot just in case the JavaScript doesn't load. Note that interactives are deferred in loading so as not to interfere with ads and everything else.
 
-
+Next: [[Development]]
