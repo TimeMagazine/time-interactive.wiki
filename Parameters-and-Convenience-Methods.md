@@ -25,3 +25,5 @@ There are also a few extremely simple function that I use often enough to bake t
 + `shuffle`: Randomly reorder an array
 + `getRandom`: Get a random element from an array (without removing it)
 + `guid`: Generate a random `uuidv4` unique identifier. Used mainly when we are (always very transparently) allowing users to optionally submit anonymous data to a DynamoDB database.
+
+Next: [[Previewing and Deploying]]
