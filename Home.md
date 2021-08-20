@@ -33,7 +33,9 @@ Many editorial interactive projects fail on the power of their complexity. At TI
 
 ## The Wilson Rule:
 
->When an interactive data visualization is paired with written analysis, the user should be able to recreate all of the author's assertions in the interactive itself. The author should not have access to tools or information that the user does not. For example, if the text states that "cases have gone up 23 percentage points since the law went into effect," that statement should be visually obvious or easily surfaced in the visualization of said cases.
+>When an interactive data visualization is paired with written analysis, the user should be able to recreate all of the author's assertions in the interactive itself. The author should not have access to tools or information that the user does not.
+
+For example, if the text states that "cases have gone up 23 percentage points since the law went into effect," that statement should be visually obvious or easily surfaced in the visualization of said cases.
 
 This is an aspirational rule that has been violated many times by its author, Chris Wilson.
 
