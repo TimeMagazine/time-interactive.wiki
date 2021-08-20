@@ -1,4 +1,4 @@
-Welcome to the wiki page for TIME's editorial engineering framework. Here's a good order of pages to read:
+Welcome to the wiki page for TIME's editorial engineering framework. Here's a good order in which to read the pages after you scan the scintillating discussion below. Each page links to the next one.
 
 + [[Getting Started]]
 + [[Development]]
