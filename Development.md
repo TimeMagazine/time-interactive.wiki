@@ -48,3 +48,5 @@ As you'll see, the generated `debug.js` has some nice features:
 	}
 
 From here on out, this little world inside a single `<div>` is your oyster.
+
+Next: [[Parameters and Convenience Methods]]
