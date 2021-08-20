@@ -1,4 +1,4 @@
-Welcome to the wiki page for the Time.com interactive team. Here's a good order of pages to read:
+Welcome to the wiki page for TIME's editorial engineering framework. Here's a good order of pages to read:
 
 + [[Getting Started]]
 + [[How it Works]]
@@ -9,11 +9,13 @@ Welcome to the wiki page for the Time.com interactive team. Here's a good order 
 
 ## Philosophy
 
-Newsroom apps need to be decoupled from the content management system and the current page environment so that they stand the greatest chance of surviving future changes and CMS migrations. At the same time, they need to be good DOM citizens when running in an article page without an iframe's prophylactic embrace. Bundling apps with `browserify` allows us to enclose everything the app needs to survive in one file that can run either inside a Time.com page or on its own via the bare-bones `index.html` that accompanies each new app generated with this module. jQuery is the only dependency for our apps that is not bundled into the final script file, and at some future point we'll allow them to add it to the mix if it isn't located on the parent page.
+Newsroom apps need to be decoupled from the content management system and the current page environment so that they stand the greatest chance of surviving future changes and CMS migrations. At the same time, they need to be good DOM citizens when running in an article page without an iframe's prophylactic embrace. Bundling apps with Webpack allows us to enclose everything the app needs to survive in one file that can run either inside a Time.com page or on its own via the bare-bones `embed.html` that accompanies each new app generated with this module.
 
-To that end, our interactives at Time are developed independently from the CMS and bundled into self-assembling Javascript files using [webpack](https://webpack.github.io/). They are both discrete--requiring no dependencies--and discreet--interfering as little as possible with the rest of the page. 
+To that end, our interactives at Time are developed independently from the CMS and bundled into self-assembling Javascript files using [webpack](https://webpack.github.io/). They are both discr_ete_--requiring no dependencies--and discr_eet_--interfering as little as possible with the rest of the page (usually not at all).
 
 ## The Cardinal Rule: EULER
+
+Many editorial interactive projects fail on the power of their complexity. At TIME, we believe that the _first_ thing the reader sees has an obvious purpose and message, even if it allows for extensive further engagement. This is known as the "EULER Principle":
 
 **E**asily
 **U**nderstood by the
@@ -21,12 +23,11 @@ To that end, our interactives at Time are developed independently from the CMS a
 **E**ngaged
 **R**eader
 
-## Standards
-
-Code [[best-practices|Standards]] (or must-practices, if you report to Chris Wilson).
-
 ## The Wilson Rule:
->When an interactive data visualization is paired with written analysis, the user should be able to recreate all of the author's assertions in the interactive itself. The author should not have access to tools or information that the user does not.
+
+>When an interactive data visualization is paired with written analysis, the user should be able to recreate all of the author's assertions in the interactive itself. The author should not have access to tools or information that the user does not. For example, if the text states that "cases have gone up 23 percentage points since the law went into effect," that statement should be visually obvious or easily surfaced in the visualization of said cases.
+
+This is an aspirational rule that has been violated many times by its author, Chris Wilson.
 
 See more [[discussion|The Wilson Rule]] of Wilson Rule.
 
@@ -37,5 +38,3 @@ See more [[discussion|The Wilson Rule]] of Wilson Rule.
 ## People
 
 + Chris Wilson ([@wilson428](https://github.com/wilson428/))
-+ Dave Johnson ([@davejohn](https://github.com/davejohn/))
-+ Pratheek Rebala ([@pratheekrebala](https://github.com/pratheekrebala/))
