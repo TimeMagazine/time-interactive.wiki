@@ -36,16 +36,15 @@ As you'll see, the generated `debug.js` has some nice features:
 	/* this fires when the page is ready */
 	time("my_awesome_app_2020", function(interactive) {
 
-	/* base.html is automatically added to the <div> */
-	interactive.el.innerHTML = require("./src/base.html")();
+		/* base.html is automatically added to the <div> */
+		interactive.el.innerHTML = require("./src/base.html")();
 
-	let el = select(interactive.el);
-	/*
-	this is an extremely useful d3 selection of the parent div.
-	anytime you want to select an element, use `el.select` or `el.selectAll` so that
-	you don't accidentally select something outside of the interactive
-	*/
-
+		let el = select(interactive.el);
+		/*
+		this is an extremely useful d3 selection of the parent div.
+		anytime you want to select an element, use `el.select` or `el.selectAll` so that
+		you don't accidentally select something outside of the interactive
+		*/
 }
 
 From here on out, this little world inside a single `<div>` is your oyster.
