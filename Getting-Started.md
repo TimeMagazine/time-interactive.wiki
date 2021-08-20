@@ -13,7 +13,7 @@ When globally installed, the module will bootstrap a project in the local direct
 
 	time-interactive [project_id]
 
-**By convention, all interactives are lowercase with hyphens.** There is no namespace, so they should be descriptive and unique. Years make for good descriptive elements, in case you made the same thing last year and have forgotten. This will be the `id` of a `div` in which the interactive lives, so it must be [HTML5 compliant](https://html.spec.whatwg.org/multipage/dom.html#the-id-attribute).
+**By convention, all interactives are lowercase with underscores.** There is no namespace, so they should be descriptive and unique. Years make for good descriptive elements, in case you made the same thing last year and have forgotten. This will be the `id` of a `div` in which the interactive lives, so it must be [HTML5 compliant](https://html.spec.whatwg.org/multipage/dom.html#the-id-attribute).
 
 If the script detects an existing `time-interactive` project in the local directory by that name with an older version of `time-interactive`, it will ask you if you want to update it, which will update dependencies and any improvements to the transpilation we might have made.
 
