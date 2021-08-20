@@ -34,3 +34,5 @@ The package.json has several shortcuts for building and deploying. You'll need t
 ## So How Do I Get it On the Page?
 
 Once the short-code is in place, you just need to deploy the minified script file. This uploads both to our static S3 bucket and, sometimes after a few minutes, to `\\assets.time.com/interactives/my_awesome_app_2021/script-min.js`. If you made a mistake and need a fix to propagate quickly, ask Chris Wilson, who still has the secret key from Fred Cooper.
+
+Next: [[Safety First]]!
