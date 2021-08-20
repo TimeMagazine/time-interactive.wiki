@@ -7,6 +7,10 @@ Welcome to the wiki page for TIME's editorial engineering framework. Here's a go
 + [[Deployment]]
 + [[Convenience Methods]]
 
+## TL;DR
+
+This repository provides both a [command-line script](https://github.com/TimeMagazine/time-interactive/blob/master/bin/generate.js) for generating new projects and a [client-side script](https://github.com/TimeMagazine/time-interactive/blob/master/index.js) with a few convenience functions.
+
 ## Philosophy
 
 Newsroom apps need to be decoupled from the content management system and the current page environment so that they stand the greatest chance of surviving future changes and CMS migrations. At the same time, they need to be good DOM citizens when running in an article page without an iframe's prophylactic embrace. Bundling apps with Webpack allows us to enclose everything the app needs to survive in one file that can run either inside a Time.com page or on its own via the bare-bones `embed.html` that accompanies each new app generated with this module.
