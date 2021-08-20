@@ -1,6 +1,6 @@
 Welcome to the wiki page for TIME's editorial engineering framework. Here's a good order of pages to read:
 
-+ [[Setup]]
++ [[Getting-Started]]
 + [[How it Works]]
 + [[Safety First]]
 + [[Adding Parameters]]
